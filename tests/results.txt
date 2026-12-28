@@ -1,0 +1,257 @@
+﻿OSCLASS 8.4.0 - LINKS (SLUGS) BEFORE AND AFTER THE NEW formatting.php
+Every link is made as in osc_item_url(): osc_sanitizeString(str_replace(',', '-', $title)),
+with the site language shown before the title.
+
+
+1. EXAMPLES
+-----------
+
+ro_RO  Apartament în București, Ștefan cel Mare
+  Osclass 8.4.0: apartament-in-bucure%c8%99ti-%c8%98tefan-cel-mare
+  New:           apartament-in-bucuresti-stefan-cel-mare
+
+ro_RO  Țuică, şarpe şi ţară (litere cu sedilă)
+  Osclass 8.4.0: %c8%9auica-sarpe-si-tara-litere-cu-sedila
+  New:           tuica-sarpe-si-tara-litere-cu-sedila
+
+ro_RO  Anvelope 205/55 R16
+  Osclass 8.4.0: anvelope-20555-r16
+  New:           anvelope-205-55-r16
+
+ro_RO  Casă/Vilă de vânzare
+  Osclass 8.4.0: casavila-de-vanzare
+  New:           casa-vila-de-vanzare
+
+ro_RO  Vila S+P+E în Câmpulung, apartament 3+1
+  Osclass 8.4.0: vila-spe-in-campulung-apartament-31
+  New:           vila-s-p-e-in-campulung-apartament-3-1
+
+ro_RO  Spații de închiriat | 36–210 mp | Cluj
+  Osclass 8.4.0: spa%c8%9bii-de-inchiriat-36210-mp-cluj
+  New:           spatii-de-inchiriat-36-210-mp-cluj
+
+ro_RO  Închirieri Auto Bucuresti – Otopeni | Masini Moderne &amp; Conditii Flexibile
+  Osclass 8.4.0: inchirieri-auto-bucuresti-otopeni-masini-moderne-amp-conditii-flexibile
+  New:           inchirieri-auto-bucuresti-otopeni-masini-moderne-conditii-flexibile
+
+ro_RO  Apartament 1,5 camere, 10:30 vizionare, 2×3 m
+  Osclass 8.4.0: apartament-1-5-camere-1030-vizionare-23-m
+  New:           apartament-1-5-camere-10-30-vizionare-2x3-m
+
+de_DE  Schöne Wohnung, Straße in Düsseldorf
+  Osclass 8.4.0: schone-wohnung-strase-in-dusseldorf
+  New:           schoene-wohnung-strasse-in-duesseldorf
+
+de_AT  Wohnung in Österreich, Grüße aus Wörgl
+  Osclass 8.4.0: wohnung-in-osterreich-gruse-aus-worgl
+  New:           wohnung-in-oesterreich-gruesse-aus-woergl
+
+da_DK  Lejlighed på Østerbro, Århus
+  Osclass 8.4.0: lejlighed-pa-osterbro-arhus
+  New:           lejlighed-paa-oesterbro-aarhus
+
+nb_NO  Leilighet i Tromsø, Bærum
+  Osclass 8.4.0: leilighet-i-tromso-baerum
+  New:           leilighet-i-tromsoe-baerum
+
+sv_SE  Lägenhet i Göteborg, Malmö
+  Osclass 8.4.0: lagenhet-i-goteborg-malmo
+  New:           lagenhet-i-goteborg-malmo   (same)
+
+fi_FI  Asunto Järvenpäässä
+  Osclass 8.4.0: asunto-jarvenpaassa
+  New:           asunto-jarvenpaassa   (same)
+
+is_IS  Íbúð í Þorlákshöfn, Garðabær
+  Osclass 8.4.0: ibue-i-orlakshofn-gareabaer
+  New:           ibud-i-thorlakshofn-gardabaer
+
+pl_PL  Mieszkanie w Łodzi, Gdańsk, Żółć
+  Osclass 8.4.0: mieszkanie-w-lodzi-gdansk-zolc
+  New:           mieszkanie-w-lodzi-gdansk-zolc   (same)
+
+cs_CZ  Byt v Brně, Ústí nad Labem, Říčany
+  Osclass 8.4.0: byt-v-brne-usti-nad-labem-ricany
+  New:           byt-v-brne-usti-nad-labem-ricany   (same)
+
+hu_HU  Eladó lakás Győrben, Pécs
+  Osclass 8.4.0: elado-lakas-gyorben-pecs
+  New:           elado-lakas-gyorben-pecs   (same)
+
+tr_TR  Kadıköy'de satılık daire, Şişli, 3+1
+  Osclass 8.4.0: kadikoyde-satilik-daire-sisli-31
+  New:           kadikoyde-satilik-daire-sisli-3-1
+
+az_AZ  Bakıda mənzil, Gəncə
+  Osclass 8.4.0: bakida-m%c9%99nzil-g%c9%99nc%c9%99
+  New:           bakida-menzil-gence
+
+vi_VN  Căn hộ đẹp ở Hà Nội, Đà Nẵng
+  Osclass 8.4.0: can-ho-dep-o-ha-noi-da-nang
+  New:           can-ho-dep-o-ha-noi-da-nang   (same)
+
+fr_FR  Appartement à Besançon, cœur de ville
+  Osclass 8.4.0: appartement-a-besancon-coeur-de-ville
+  New:           appartement-a-besancon-coeur-de-ville   (same)
+
+es_ES  Piso en España, Cádiz
+  Osclass 8.4.0: piso-en-espana-cadiz
+  New:           piso-en-espana-cadiz   (same)
+
+pt_BR  Apartamento em São Paulo, Fortaleza
+  Osclass 8.4.0: apartamento-em-sao-paulo-fortaleza
+  New:           apartamento-em-sao-paulo-fortaleza   (same)
+
+hr_HR  Stan u Đakovu, Čakovec
+  Osclass 8.4.0: stan-u-dakovu-cakovec
+  New:           stan-u-dakovu-cakovec   (same)
+
+sr_RS  Стан у Београду, Ћуприја, Ђурђево, Чачак
+  Osclass 8.4.0: stan-u-beogradu-tuprija-dzurdzevo-chachak
+  New:           stan-u-beogradu-cuprija-djurdjevo-cacak
+
+bs_BA  Stan u Đakovici, Žepče
+  Osclass 8.4.0: stan-u-dakovici-zepce
+  New:           stan-u-djakovici-zepce
+
+bg_BG  Апартамент в Търговище, България, София
+  Osclass 8.4.0: apartament-v-trgovishhe-blgarija-sofija
+  New:           apartament-v-targovishte-balgaria-sofia
+
+mk_MK  Стан во Скопје, Ѓорче Петров, Кичево
+  Osclass 8.4.0: stan-vo-skopje-%d0%83orche-petrov-kichevo
+  New:           stan-vo-skopje-gjorche-petrov-kichevo
+
+ru_RU  Квартира в Ярославле, Щёлково, Хабаровск
+  Osclass 8.4.0: kvartira-v-jaroslavle-shhjolkovo-habarovsk
+  New:           kvartira-v-yaroslavle-shchyolkovo-khabarovsk
+
+uk_UA  Квартира у Києві, Львів, Ялта, Згурівка, Їжакевич
+  Osclass 8.4.0: kvartira-u-kijevj-lvjv-jalta-zgurjvka-jzhakevich
+  New:           kvartyra-u-kyievi-lviv-yalta-zghurivka-yizhakevych
+
+be_BY  Кватэра ў Мінску, Магілёў, Гомель
+  Osclass 8.4.0: kvatjera-u-mjnsku-magjljou-gomel
+  New:           kvatera-w-minsku-mahilyow-homel
+
+kk_KZ  Алматыдағы пәтер, Қарағанды, Өскемен
+  Osclass 8.4.0: almatyda%d2%93y-p%d3%99ter-%d2%9aara%d2%93andy-%d3%a8skemen
+  New:           almatydagy-pater-qaragandy-oskemen
+
+ky_KG  Бишкектеги үй, Жалал-Абад
+  Osclass 8.4.0: bishkektegi-%d2%afj-zhalal-abad
+  New:           bishkektegi-uy-jalal-abad
+
+mn_MN  Улаанбаатар хотод байр, Өлгий
+  Osclass 8.4.0: ulaanbaatar-hotod-bajr-%d3%a8lgij
+  New:           ulaanbaatar-khotod-bayr-olgiy
+
+uz_UZ  Тошкентда уй, Хоразм, Ўзбекистон
+  Osclass 8.4.0: toshkentda-uj-horazm-uzbekiston
+  New:           toshkentda-uy-xorazm-ozbekiston
+
+tg_TJ  Хонаи истиқоматӣ дар Душанбе, Хуҷанд
+  Osclass 8.4.0: honai-isti%d2%9bomat%d3%a3-dar-dushanbe-hu%d2%b7and
+  New:           khonai-istiqomati-dar-dushanbe-khujand
+
+el_GR  Διαμέρισμα στη Θεσσαλονίκη, Λουτράκι, Γλυφάδα
+  Osclass 8.4.0: diamerisma-sti-thessaloniki-loytraki-glyfada
+  New:           diamerisma-sti-thessaloniki-loutraki-glyfada
+
+el_GR  Ευκαρπία, Αύρα, Μπαλί, Άγγελος, Ταΰγετος
+  Osclass 8.4.0: eykarpia-ayra-mpali-aggelos-ta%ce%b0getos
+  New:           efkarpia-avra-bali-angelos-taygetos
+
+hy_AM  Բնակարան Երևանում, Եղվարդ, Ուջան, Օշական
+  Osclass 8.4.0: %d4%b2%d5%b6%d5%a1%d5%af%d5%a1%d6%80%d5%a1%d5%b6-%d4%b5%d6%80%d6%87%d5%a1%d5%b6%d5%b8%d6%82%d5%b4-%d4%b5%d5%b2%d5%be%d5%a1%d6%80%d5%a4-%d5%88%d6%82%d5%bb%d5%a1%d5%b6-%d5%95%d5%b7%d5%a1%d5%af%d5%a1%d5%b6
+  New:           bnakaran-yerevanum-yeghvard-ujan-oshakan
+
+ka_GE  ბინა თბილისში, ქუთაისი, ბათუმი
+  Osclass 8.4.0: %e1%83%91%e1%83%98%e1%83%9c%e1%83%90-%e1%83%97%e1%83%91%e1%83%98%e1%83%9a%e1%83%98%e1%83%a1%e1%83%a8%e1%83%98-%e1%83%a5%e1%83%a3%e1%83%97%e1%83%90%e1%83%98%e1%83%a1%e1%83%98-%e1%83%91%e1%83%90%e1%83%97%e1%83%a3%e1%83%9b%e1%83%98
+  New:           bina-tbilisshi-kutaisi-batumi
+
+ko_KR  서울 아파트 매매, 한국어, 신라, 종로, 부산
+  Osclass 8.4.0: %ec%84%9c%ec%9a%b8-%ec%95%84%ed%8c%8c%ed%8a%b8-%eb%a7%a4%eb%a7%a4-%ed%95%9c%ea%b5%ad%ec%96%b4-%ec%8b%a0%eb%9d%bc-%ec%a2%85%eb%a1%9c-%eb%b6%80%ec%82%b0
+  New:           seoul-apateu-maemae-hangugeo-silla-jongno-busan
+
+ja_JP  東京のマンション ２ＬＤＫ
+  Osclass 8.4.0: %e6%9d%b1%e4%ba%ac%e3%81%ae%e3%83%9e%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%b3-%ef%bc%92%ef%bc%ac%ef%bc%a4%ef%bc%ab
+  New:           %e6%9d%b1%e4%ba%ac%e3%81%ae%e3%83%9e%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%b3-2ldk
+
+zh_CN  北京公寓出租
+  Osclass 8.4.0: %e5%8c%97%e4%ba%ac%e5%85%ac%e5%af%93%e5%87%ba%e7%a7%9f
+  New:           %e5%8c%97%e4%ba%ac%e5%85%ac%e5%af%93%e5%87%ba%e7%a7%9f   (same)
+
+ar_SA  شقة للبيع في دبي
+  Osclass 8.4.0: %d8%b4%d9%82%d8%a9-%d9%84%d9%84%d8%a8%d9%8a%d8%b9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a
+  New:           %d8%b4%d9%82%d8%a9-%d9%84%d9%84%d8%a8%d9%8a%d8%b9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a   (same)
+
+he_IL  דירה למכירה בתל אביב
+  Osclass 8.4.0: %d7%93%d7%99%d7%a8%d7%94-%d7%9c%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91
+  New:           %d7%93%d7%99%d7%a8%d7%94-%d7%9c%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%91%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91   (same)
+
+th_TH  คอนโดในกรุงเทพ
+  Osclass 8.4.0: %e0%b8%84%e0%b8%ad%e0%b8%99%e0%b9%82%e0%b8%94%e0%b9%83%e0%b8%99%e0%b8%81%e0%b8%a3%e0%b8%b8%e0%b8%87%e0%b9%80%e0%b8%97%e0%b8%9e
+  New:           %e0%b8%84%e0%b8%ad%e0%b8%99%e0%b9%82%e0%b8%94%e0%b9%83%e0%b8%99%e0%b8%81%e0%b8%a3%e0%b8%b8%e0%b8%87%e0%b9%80%e0%b8%97%e0%b8%9e   (same)
+
+hi_IN  दिल्ली में फ्लैट
+  Osclass 8.4.0: %e0%a4%a6%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b2%e0%a5%80-%e0%a4%ae%e0%a5%87%e0%a4%82-%e0%a4%ab%e0%a5%8d%e0%a4%b2%e0%a5%88%e0%a4%9f
+  New:           %e0%a4%a6%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b2%e0%a5%80-%e0%a4%ae%e0%a5%87%e0%a4%82-%e0%a4%ab%e0%a5%8d%e0%a4%b2%e0%a5%88%e0%a4%9f   (same)
+
+yo_NG  Ilé tó ṣe é gbé ní Èkó
+  Osclass 8.4.0: ile-to-%e1%b9%a3e-e-gbe-ni-eko
+  New:           ile-to-se-e-gbe-ni-eko
+
+ha_NG  Gidan sayarwa a Ƙano, ɗaki
+  Osclass 8.4.0: gidan-sayarwa-a-%c6%98ano-%c9%97aki
+  New:           gidan-sayarwa-a-kano-daki
+
+en_US  Car & Van – 2015 model / 1.6 TDI (diesel)
+  Osclass 8.4.0: car-van-2015-model-1-6-tdi-diesel
+  New:           car-van-2015-model-1-6-tdi-diesel   (same)
+
+
+2. ALL LANGUAGES (Unicode CLDR letters of each language)
+--------------------------------------------------------
+
+Letters other than a-z used by these languages, by alphabet, and how many become Latin letters in the link:
+
+                 letters   Osclass 8.4.0   new file
+  Latin              360             269        357  (the other 3 are apostrophe-like: ʔ Ꞌ ꞌ)
+  Cyrillic           134              87        130  (the other 4 are ь Ь ъ Ъ; Bulgarian ъ = a)
+  Greek               69              67         69
+  Armenian            76               0         76
+  Georgian            66               0         66
+  Korean          11,172               0     11,172  (all Hangul syllables)
+
+Languages where some letters become codes (%xx) or disappear from the link:
+  Osclass 8.4.0: 55 of 179
+  new file:       0 of 179
+
+Languages with errors in 8.4.0:
+  Latin: Aghem (ǎ Ǎ ɛ Ɛ ǐ Ǐ); Akan (ɛ Ɛ ɔ Ɔ); Asturian (ḥ Ḥ ḷ Ḷ); Azerbaijani (ə Ə); Basaa (ǎ Ǎ ɓ Ɓ ɛ Ɛ); Anii (ɖ Ɖ ǝ Ǝ ɛ Ɛ); Bambara (ɛ Ɛ ɲ Ɲ ɔ Ɔ); Welsh (ẃ Ẃ ẁ Ẁ ẅ Ẅ); Zarma (ɲ Ɲ); Duala (ɓ Ɓ ɗ Ɗ ɛ Ɛ); Ewe (ɖ Ɖ ɛ Ɛ ƒ Ƒ); Ewondo (ǎ Ǎ ə Ə ɛ Ɛ); Fula (ɓ Ɓ ɗ Ɗ ƴ Ƴ); Hausa (ɓ Ɓ ɗ Ɗ ƙ Ƙ); Igbo (ṅ Ṅ); Icelandic (þ Þ); Ngomba (ǎ Ǎ ɛ Ɛ ǐ Ǐ); Kabyle (ḍ Ḍ ɛ Ɛ ǧ Ǧ); Koyra Chiini (ɲ Ɲ); Kako (ɓ Ɓ ɗ Ɗ ɛ Ɛ); Bafia (ǝ Ǝ ɛ Ɛ ɔ Ɔ); Kuvi (ḍ Ḍ ḷ Ḷ ṅ Ṅ); Langi (ɨ Ɨ ʉ Ʉ); Lakota (ǧ Ǧ ȟ Ȟ); Lingala (ǎ Ǎ ɛ Ɛ ǐ Ǐ); Luba-Katanga (ɛ Ɛ ɔ Ɔ); Masai (ɛ Ɛ ɨ Ɨ ɔ Ɔ); Metaʼ (ə Ə ɔ Ɔ); Mundang (ɓ Ɓ ɗ Ɗ ǝ Ǝ); Nama (ǀ ǁ ǂ ǃ); Kwasio (ǎ Ǎ ɓ Ɓ ǝ Ǝ); Ngiemboon (ǎ Ǎ ɛ Ɛ ḿ Ḿ); Nuer (ɛ Ɛ ɣ Ɣ ɔ Ɔ); Prussian (ḑ Ḑ ț Ț); Romanian (ș Ș ț Ț); Koyraboro Senni (ɲ Ɲ); Tasawaq (ɲ Ɲ); Central Atlas Tamazight (ḍ Ḍ ɛ Ɛ ɣ Ɣ); Yangben (ǎ Ǎ ɛ Ɛ ǒ Ǒ); Yoruba (ḿ Ḿ ǹ Ǹ ṣ Ṣ)
+  Cyrillic: Bulgarian (ъ Ъ); Chuvash (ӑ Ӑ ӗ Ӗ ҫ Ҫ); Kazakh (ә Ә ғ Ғ қ Қ); Kyrgyz (ң Ң ө Ө ү Ү); Macedonian (ѓ Ѓ ѕ Ѕ); Mongolian (ө Ө ү Ү); Ossetic (ӕ Ӕ); Yakut (ҕ Ҕ ҥ Ҥ ө Ө); Tajik (ғ Ғ ӣ Ӣ қ Қ); Tatar (ә Ә җ Җ ң Ң); Ukrainian (Є)
+  Greek: Greek (ΐ ΰ)
+  Armenian: Armenian (ա Ա բ Բ գ Գ)
+  Georgian: Georgian (ა Ა ბ Ბ გ Გ)
+  Korean: Korean (가 각 갂 갃 간 갅)
+
+56 other languages (Chinese, Japanese, Arabic, Persian, Hebrew, Thai, Indian languages ...) keep
+their own letters in the link, as in 8.4.0.
+
+
+3. REAL TITLES
+--------------
+
+16,408 listing titles of tanu.ro (Romanian, 11,550 listings):
+- Romanian letters (ă â î ș ț, also the old ş ţ) give the same link as before.
+- 733 titles (4.5%) get a different link, only where 8.4.0 glued words or numbers together
+  (36–210 mp, D+P+M, 43 mp+balcon, Buna Ziua|108 mp, având:apa) or left "amp" in the link.
+
+
+4. SPEED
+--------
+
+50,000 links (Romanian, Russian, German and English titles), PHP 8.3:
+  Osclass 8.4.0: 9.2 microseconds per link
+  new file:      7.3 microseconds per link
